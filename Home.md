@@ -16,3 +16,12 @@ The generation of descriptors is based on the high-level information provided by
 
 ### JavaScript
 The entire generation is implemented in JavaScript and executed on the front-end browser. In addition to third-party code, e.g., [prettify](https://github.com/google/code-prettify), there is `generate.js` for general functionality, e.g., loading the default descriptors and providing listeners for the buttons. Furthermore, there are separate files `genTango.js` and `genOsm.js` that handle the generation of descriptors for 5GTANGO and OSM, respectively. Similarly, further files can be added to enable generation of descriptors for other platforms.
+
+
+## Lead Developers
+
+The following lead developers are responsible for this repository and have admin rights. They can, for example, merge pull requests.
+
+* Stefan Schneider (@StefanUPB)
+* Manuel Peuster (@mpeuster)
+
